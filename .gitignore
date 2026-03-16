@@ -1,0 +1,5 @@
+.terraform/
+awscliv2.zip
+aws/
+*.zip
+*.pem
